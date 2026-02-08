@@ -1,0 +1,28 @@
+{
+  "name": "khandava-store",
+  "description": "Product catalog for Khandava - handmade jewelry and sustainable goods including clothing, skincare, and recycled jewelry. Browse ethically-sourced products.",
+  "version": "1.0.0",
+  "type": "api",
+  "capabilities": {
+    "resources": [
+      {
+        "name": "product_catalog",
+        "description": "Complete product catalog with handmade jewelry, sustainable clothing, natural skincare, and recycled jewelry",
+        "uri": "https://eotmz3xml07kave.m.pipedream.net",
+        "mimeType": "application/json"
+      }
+    ]
+  },
+  "vendor": {
+    "name": "Khandava",
+    "url": "https://shopkhandava.com"
+  },
+  "authentication": {
+    "type": "none"
+  },
+  "metadata": {
+    "category": "commerce",
+    "tags": ["ecommerce", "shopping", "sustainable", "handmade", "jewelry", "ethical-fashion"],
+    "shopify": true
+  }
+}
